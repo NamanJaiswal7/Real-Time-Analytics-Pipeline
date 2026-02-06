@@ -1,0 +1,10 @@
+/usr/src/app/src/main/java/com/analytics/pipeline/model/Event.java
+/usr/src/app/src/main/java/com/analytics/pipeline/controller/ProducerController.java
+/usr/src/app/src/main/java/com/analytics/pipeline/RealTimeAnalyticsPipelineApplication.java
+/usr/src/app/src/main/java/com/analytics/pipeline/controller/DashboardController.java
+/usr/src/app/src/main/java/com/analytics/pipeline/config/KafkaConfig.java
+/usr/src/app/src/main/java/com/analytics/pipeline/model/Metric.java
+/usr/src/app/src/main/java/com/analytics/pipeline/config/RedisConfig.java
+/usr/src/app/src/main/java/com/analytics/pipeline/service/EventIngestionService.java
+/usr/src/app/src/main/java/com/analytics/pipeline/repository/TimeScaleRepository.java
+/usr/src/app/src/main/java/com/analytics/pipeline/service/MetricsAggregator.java
